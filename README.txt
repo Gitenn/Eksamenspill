@@ -1,7 +1,7 @@
 DAVE3625 Exam Lab
 
 An exam study game for the Introduction to AI course.
-A vibecoding project to make studying engaging and fun.
+Claude was used to build the initial structure, while all the content and functionality has been added or edited by me. 
 
 HOW TO RUN
 Keep the whole folder together and double-click quiz.html (works offline).
